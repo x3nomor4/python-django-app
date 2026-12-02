@@ -1,4 +1,9 @@
 # Django Inventory Application
+
+## For visual and educational purposes only
+Some features may not be usable or available due to the limited nature of this repository. Some assets have been removed or modified. 
+
+
 ### Windows:
 ### You will need a minimum of Python3.9 installed on your device
 - Download the zipped file of the master branch
